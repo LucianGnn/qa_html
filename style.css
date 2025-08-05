@@ -1,9 +1,14 @@
 body {
-    background-color: #ffffff;
+    background-color: #5d7355;
     margin: 20px;
 }
 p {
     text-align: center;
+}
+
+h1 {
+    text-align: center;
+    background-color: #49cf15;
 }
 
 img {
